@@ -148,6 +148,12 @@ MonoBehaviour:
     m_SerializedLabels:
     - npc_prefab
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ee29044cbb10fc24098eb9aa3a4ef902
+    m_Address: Assets/Prefabs/npc/zombie_scene
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - npc_prefab
+    FlaggedDuringContentUpdateRestriction: 0
   m_ReadOnly: 0
   m_Settings: {fileID: 11400000, guid: dd90b6ecff8020e40aa537a3ddf43594, type: 2}
   m_SchemaSet:
