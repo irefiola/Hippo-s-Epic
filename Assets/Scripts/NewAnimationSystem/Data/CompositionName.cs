@@ -25,4 +25,6 @@
     Hurt1,
     Smoking,
     Smoking1,
+    Hiccup,
+    Shake,
 }

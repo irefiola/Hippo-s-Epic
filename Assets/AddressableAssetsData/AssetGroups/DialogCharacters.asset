@@ -154,6 +154,12 @@ MonoBehaviour:
     m_SerializedLabels:
     - npc_prefab
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3c3a6d42d905369459258458d4442548
+    m_Address: Assets/Prefabs/npc/zuihan
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - npc_prefab
+    FlaggedDuringContentUpdateRestriction: 0
   m_ReadOnly: 0
   m_Settings: {fileID: 11400000, guid: dd90b6ecff8020e40aa537a3ddf43594, type: 2}
   m_SchemaSet:

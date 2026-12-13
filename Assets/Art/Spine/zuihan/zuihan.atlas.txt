@@ -1,0 +1,90 @@
+
+zuihan.png
+size: 247,868
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daocao
+  rotate: true
+  xy: 173, 148
+  size: 109, 47
+  orig: 109, 47
+  offset: 0, 0
+  index: -1
+maozi
+  rotate: true
+  xy: 2, 163
+  size: 273, 169
+  orig: 273, 169
+  offset: 0, 0
+  index: -1
+pijiu
+  rotate: true
+  xy: 2, 82
+  size: 79, 124
+  orig: 79, 124
+  offset: 0, 0
+  index: -1
+qipao2
+  rotate: false
+  xy: 128, 94
+  size: 33, 31
+  orig: 35, 34
+  offset: 1, 1
+  index: -1
+qipao4
+  rotate: false
+  xy: 128, 127
+  size: 38, 34
+  orig: 41, 36
+  offset: 2, 1
+  index: -1
+st
+  rotate: false
+  xy: 2, 641
+  size: 243, 225
+  orig: 243, 225
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 2, 438
+  size: 240, 201
+  orig: 240, 201
+  offset: 0, 0
+  index: -1
+ying
+  rotate: true
+  xy: 232, 126
+  size: 310, 13
+  orig: 310, 13
+  offset: 0, 0
+  index: -1
+youshou
+  rotate: false
+  xy: 2, 15
+  size: 108, 65
+  orig: 108, 65
+  offset: 0, 0
+  index: -1
+youtui
+  rotate: false
+  xy: 168, 64
+  size: 60, 82
+  orig: 60, 82
+  offset: 0, 0
+  index: -1
+zuoshou
+  rotate: false
+  xy: 173, 259
+  size: 57, 177
+  orig: 57, 177
+  offset: 0, 0
+  index: -1
+zuotui
+  rotate: true
+  xy: 112, 2
+  size: 60, 69
+  orig: 60, 69
+  offset: 0, 0
+  index: -1
