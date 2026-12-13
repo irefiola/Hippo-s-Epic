@@ -160,6 +160,12 @@ MonoBehaviour:
     m_SerializedLabels:
     - npc_prefab
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f78346870cc50224ab26f7f886a12682
+    m_Address: Assets/Prefabs/npc/boomboss
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - npc_prefab
+    FlaggedDuringContentUpdateRestriction: 0
   m_ReadOnly: 0
   m_Settings: {fileID: 11400000, guid: dd90b6ecff8020e40aa537a3ddf43594, type: 2}
   m_SchemaSet:
